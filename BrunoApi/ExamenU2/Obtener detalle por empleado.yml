@@ -1,0 +1,15 @@
+info:
+  name: Obtener detalle por empleado
+  type: http
+  seq: 20
+
+http:
+  method: GET
+  url: http://localhost:5222/api/detallesplanilla/empleado/bcbe011c-5279-431b-8811-47ce186bcecf
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

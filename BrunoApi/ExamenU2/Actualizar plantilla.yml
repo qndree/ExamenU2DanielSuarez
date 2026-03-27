@@ -1,0 +1,22 @@
+info:
+  name: Actualizar plantilla
+  type: http
+  seq: 10
+
+http:
+  method: PUT
+  url: http://localhost:5222/api/planillas/422a70fa-f124-4d55-8a56-a727fed266c7
+  body:
+    type: json
+    data: |-
+      {
+        "periodo": "Marzo 2026",
+        "fechaPago": "2026-04-01"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

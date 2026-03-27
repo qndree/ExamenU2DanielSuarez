@@ -1,0 +1,15 @@
+info:
+  name: Eliminar planilla
+  type: http
+  seq: 11
+
+http:
+  method: DELETE
+  url: http://localhost:5222/api/planillas/407c24da-9653-4874-987b-b49ad3c69da8
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

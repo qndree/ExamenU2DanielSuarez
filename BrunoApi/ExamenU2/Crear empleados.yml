@@ -1,0 +1,27 @@
+info:
+  name: Crear empleados
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:5222/api/empleados
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Juan2",
+        "apellido": "Pérez2",
+        "documento": "0801199900002",
+        "fechaContratacion": "2025-01-15",
+        "departamento": "Contabilidad",
+        "puestoTrabajo": "Contador",
+        "salarioBase": 12000.00
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

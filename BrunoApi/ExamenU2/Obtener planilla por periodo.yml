@@ -1,0 +1,15 @@
+info:
+  name: Obtener planilla por periodo
+  type: http
+  seq: 12
+
+http:
+  method: GET
+  url: http://localhost:5222/api/planillas/periodo/Marzo 2026
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

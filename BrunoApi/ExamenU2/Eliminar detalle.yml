@@ -1,0 +1,15 @@
+info:
+  name: Eliminar detalle
+  type: http
+  seq: 19
+
+http:
+  method: DELETE
+  url: http://localhost:5222/api/detallesplanilla/5ddd783f-ee4f-4e86-b0d8-c47cafd7d7be
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,22 @@
+info:
+  name: Crear planilla
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: http://localhost:5222/api/planillas
+  body:
+    type: json
+    data: |-
+      {
+        "periodo": "Abril 2026",
+        "fechaPago": "2026-07-31"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

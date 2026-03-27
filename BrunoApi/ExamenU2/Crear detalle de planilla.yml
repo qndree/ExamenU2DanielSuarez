@@ -1,0 +1,28 @@
+info:
+  name: Crear detalle de planilla
+  type: http
+  seq: 15
+
+http:
+  method: POST
+  url: http://localhost:5222/api/detallesplanilla
+  body:
+    type: json
+    data: |-
+      {
+        "planillaId": "2777db4c-7d84-4abf-b84f-b6065654e2bb",
+        "empleadoId": "bcbe011c-5279-431b-8811-47ce186bcecf",
+        "salarioBase": 15000.00,
+        "horasExtra": 10,
+        "montoHorasExtra": 2500.00,
+        "bonificaciones": 1000.00,
+        "deducciones": 500.00,
+        "comentarios": "Pago normal del mes"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

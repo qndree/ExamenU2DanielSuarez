@@ -1,0 +1,28 @@
+info:
+  name: Actualizar detalle
+  type: http
+  seq: 18
+
+http:
+  method: PUT
+  url: http://localhost:5222/api/detallesplanilla/5ddd783f-ee4f-4e86-b0d8-c47cafd7d7be
+  body:
+    type: json
+    data: |-
+      {
+        "planillaId": "134f257e-ddef-4899-a33c-c6178c651125",
+        "empleadoId": "a5cd203e-4b6b-4132-ada6-be686588bfc6",
+        "salarioBase": 15000.00,
+        "horasExtra": 15,
+        "montoHorasExtra": 3750.00,
+        "bonificaciones": 2000.00,
+        "deducciones": 800.00,
+        "comentarios": "Pago con horas extra actualizadas"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

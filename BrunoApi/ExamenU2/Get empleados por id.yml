@@ -1,0 +1,15 @@
+info:
+  name: Get empleados por id
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: http://localhost:5222/api/empleados/df11bf03-7f42-479d-8f06-d06a38d718d0
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,27 @@
+info:
+  name: Actualizar empleado
+  type: http
+  seq: 5
+
+http:
+  method: PUT
+  url: http://localhost:5222/api/empleados/df11bf03-7f42-479d-8f06-d06a38d718d0
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Juan",
+        "apellido": "Pérez",
+        "documento": "0801199900001",
+        "fechaContratacion": "2024-01-15",
+        "departamento": "Contabilidad",
+        "puestoTrabajo": "Contador",
+        "salarioBase": 15000.00
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
